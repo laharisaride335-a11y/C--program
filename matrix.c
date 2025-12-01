@@ -1,0 +1,65 @@
+#include <stdio.h>
+int main()
+{
+	int a[10][10],b[10][10],c[10][10],i,j;
+	printf("Enter the elements of A matrix:");
+	for(i=0;i<2;i++)
+	{
+		for(j=0;j<2;j++)
+		{
+			scanf("%d",&a[i][j]);
+		}
+	}
+    printf("Enter elements of B matrix:");
+	for(i=0;i<2;i++)
+	{
+		for(j=0;j<2;j++)
+		{
+			scanf("%d",&b[i][j]);
+		}
+		printf("\n");
+	}
+    printf("\n The elements of matrix A:\n");
+    for(i=0;i<2;i++)
+    {
+    	for(j=0;j<2;j++)
+    	{
+    		printf("%d \t",a[i][j]);
+		}
+		printf("\n");
+	}
+	printf("\n The elements of matrix B:\n");
+	for(i=0;i<2;i++)
+	{
+		for(j=0;j<2;j++)
+		{
+			printf("%d \t",b[i][j]);
+		}
+		printf("\n");
+	}
+	printf("The logic of matrix A,matrix B sum matrix is C:\n");
+	for(i=0;i<2;i++)
+	{
+		for(j=0;j<2;j++)
+		{
+		printf("Enter the elements of A matrix:");
+	for(i=0;i<2;i++)
+	{
+		for(j=0;j<2;j++)
+		{
+			scanf("%d",&a[i][j]);
+		}
+	}
+}
+		}
+	}
+	printf("\n print the matrix is C:\n");
+	for(i=0;i<2;i++)
+	{
+		for(j=0;j<2;j++)
+		{
+			printf("%d\t",c[i][j]);
+		}
+		printf("\n");
+	}
+}
